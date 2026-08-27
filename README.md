@@ -34,5 +34,4 @@ Full-stack development on a WordPress + Next.js/TypeScript platform — WordPres
 ## Reach me
 
 - 📧 jesussc1821@gmail.com
-- 📱 +506 7038-4498
 - 💼 [LinkedIn](https://www.linkedin.com/in/jesús-sánchez-castro)
